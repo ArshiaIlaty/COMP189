@@ -1,0 +1,15 @@
+random_state: 42
+
+features:
+top_var_genes: 1000
+
+models:
+pca_components: 50
+knn_neighbors: 7
+
+tsne:
+perplexity: 30
+
+dbscan:
+eps: 0.7
+min_samples: 10
